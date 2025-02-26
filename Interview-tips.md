@@ -1,5 +1,4 @@
-# Interview tips
-### ### Introduction
+### Introduction
 In this reading, you will learn how to prepare for an interview and get some essential tips about presenting yourself in person and at virtual interviews.
 
 Before successfully starting a job at a company, you must demonstrate that you are a suitable candidate for the role. Getting a job can be challenging and may require attending several interviews before finding a position suited to your skill set. Ideally, you are looking for one where you are the strongest candidate for the role. It is essential to realize that even if you are well-suited to a position, there is always the possibility that a more experienced candidate is also being interviewed. So, even though you did not get a role, you could still have had a good interview. 
